@@ -1,4 +1,3 @@
-# Retrospektywa
 
 ## Co chcielibyśmy zacząć robić?
 - Lepiej przygotować się do rozmowy z Product Ownerem
